@@ -1,5 +1,5 @@
 ﻿using Homework1;
-
+//TicketSystem.Run();
 //BankSystem.Run();
 Console.WriteLine("-----Calculator-------");
 Console.Write("Enter First Number: ");
@@ -40,12 +40,13 @@ LogInSystem.Run();
 Console.WriteLine("-----WeekDays --------");
 WeekDays.Run();
 
+Console.WriteLine("-----tickets Systme --------");
+TicketSystem.Run();
 
-Console.WriteLine("-----Bank Systme --------");
+Console.WriteLine("-----Bank System --------");
 BankSystem.Run();
 
 
-Console.WriteLine("-----tickets Systme --------");
 
 
 
