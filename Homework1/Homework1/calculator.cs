@@ -1,5 +1,6 @@
 ﻿using Homework1;
 
+//BankSystem.Run();
 Console.WriteLine("-----Calculator-------");
 Console.Write("Enter First Number: ");
 double firstNum = double.Parse(Console.ReadLine());
@@ -40,6 +41,11 @@ Console.WriteLine("-----WeekDays --------");
 WeekDays.Run();
 
 
+Console.WriteLine("-----Bank Systme --------");
+BankSystem.Run();
+
+
+Console.WriteLine("-----tickets Systme --------");
 
 
 

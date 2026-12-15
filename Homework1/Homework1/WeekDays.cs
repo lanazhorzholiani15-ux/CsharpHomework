@@ -8,7 +8,7 @@ namespace Homework1
     {
         public static void Run()
         {
-            Console.WriteLine("Entre number : ");
+            Console.Write("Entre number : ");
             int num = int.Parse(Console.ReadLine());
 
             switch (num)
