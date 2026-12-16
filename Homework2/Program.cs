@@ -14,10 +14,15 @@ internal class Program
         Console.WriteLine("------Studnets Name--------");
         Task3.Run();
 
-        Console.ReadKey();
+        
 
-        Console.WriteLine("------TASK1--------");
-        Console.WriteLine("------TASK1--------");
+        Console.WriteLine("------Password System(correct: admin123)--------");
+        Task4.Run();
+        
+
+        Console.WriteLine("------Guess the secret number(25)--------");
+        Task5.Run();
+        Console.ReadKey();
         Console.WriteLine("------TASK1--------");
 
 
