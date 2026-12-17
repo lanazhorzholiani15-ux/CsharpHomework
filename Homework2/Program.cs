@@ -4,7 +4,7 @@ internal class Program
 {
     private static void Main(string[] args)
     {
-
+        
         
         Console.WriteLine("------TASK1--------");
         Task1.Run();
@@ -34,7 +34,10 @@ internal class Program
         Console.WriteLine("------Multiplication Table--------");
         Task9.Run();
 
+        Console.WriteLine("------Students Grades System--------");
+        Task10.Run();
 
+        //enter something to quit
         Console.ReadKey();
 
 
