@@ -5,7 +5,7 @@ internal class Program
     private static void Main(string[] args)
     {
 
-      
+        
         Console.WriteLine("------TASK1--------");
         Task1.Run();
 
@@ -27,7 +27,16 @@ internal class Program
 
         Console.WriteLine("------ARRAY--------");
         Task7.Run();
+
+        Console.WriteLine("------Triangle Stars--------");
+        Task8.Run();
+
+        Console.WriteLine("------Multiplication Table--------");
+        Task9.Run();
+
+
         Console.ReadKey();
+
 
 
     }
