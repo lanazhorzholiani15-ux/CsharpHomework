@@ -1,5 +1,4 @@
-﻿using System.Runtime;
-using System.Security.Cryptography.X509Certificates;
+﻿
 
 namespace Homework6
 {
